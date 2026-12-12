@@ -17,15 +17,19 @@ Once Tails grabs the ring, you may notice that the Rings counter starts to chang
 Once Sonic gets collected by Tails, he goes from a "Ring" to a "Ring Sparkle" object. This Ring Sparkle is a fairly simple object, it just animates for a few moments before it disappears. If we look at its code..
 
 ```cs
-event ObjectUpdate
-	// Update our animation on a 6-frame timer
-	object.timer++
-	if object.timer == 6
-		object.timer = 0
-		object.frame++
-		[...]
-	end if
-end event
+// Update our animation on a 6-frame timer
+
+// Increase our timer by 1
+object.timer++
+
+// Is our timer equal to 6?
+if object.timer == 6
+	// Reser the timer to 0, and proceed to the next frame
+	
+	object.timer = 0
+	object.frame++
+	[...]
+end if
 ```
 
 The value we're seeing in the HUD's Rings counter is actually this Ring Sparkle's animation timer! This is because the player's Rings variable and the Ring Sparkle's timer use the same object variable slot - `object.value0`. The HUD simply draws Player 1's `value0` variable, expecting it to be Player 1's Rings. However, since Player 1 is a Ring Sparkle at this point, that means we show the sparkle's animation timer on the HUD instead.
@@ -38,4 +42,4 @@ Astute readers may have noticed that the code above only checks if `object.timer
 	<br/>
 </p>
 
-As an aside, this behaviour can actually be observed [during a normal playthrough](https://youtu.be/fPq8S4Dk-hU?t=2829) too! It's hard to notice and only happens if Tails is quick enough to follow Sonic onto the Springs as he leaves, but you can hear the Ring chime as Tails collects Sonic, as well as notice how the HUD's Rings counter rapidly increases after the Ring chime.
+As an aside, this behaviour can actually be observed [during a normal playthrough](https://youtu.be/fPq8S4Dk-hU?t=2829)! It's hard to notice and only happens if Tails is quick enough to follow Sonic onto the Springs as he leaves, but you can hear the Ring chime as Tails collects Sonic, as well as notice how the HUD's Rings counter rapidly increases after the Ring chime.
