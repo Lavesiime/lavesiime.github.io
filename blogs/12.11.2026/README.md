@@ -1,7 +1,3 @@
-# lavesiime.github.io
-
-***
-
 # Obscu-Ring..
 
 Consider this my little voice screaming out into the void, here's a random page about a fun little oddity from the mobile version of Sonic 1! This applies to both the original 2013 version, as well as the version in  _Sonic Origins_.
