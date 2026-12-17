@@ -24,12 +24,9 @@ So, after opening this stage in SonLVL-RSDK, we can see that all these Red Sprin
 
 <p align="center">
 	<br/>
-	<img src="media/2-sbzNoCap.gif"/>
+	<img src="media/3-sbz3Clean.png"/>
 	<br/>
 </p>
-<br/>
-<img src="media/3-sbz3Clean.png"/>
-<br/>
 
 Much better! With that out of the way, now we can see just what happens to Sonic once he touches that trigger..
 
